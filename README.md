@@ -10,3 +10,20 @@ Founder & Lead Developer of **ZETAPHY (ZTPHY)**: a post-quantum EVM chain (mainn
 Built: the ZETAPHY chain, the Neuro token checker, the Saphan bridge to BNB Chain and Base, and the apps on the website.
 
 ZTPHY on BNB Smart Chain: `0x68aa0f0144605024eCe1aDccFCC1626352779569` (verified on BscScan).
+
+## SAWASDEE COIN (SWD) tools
+
+Free at [swd-zetaphy.sawasdeecoin.com](https://swd-zetaphy.sawasdeecoin.com) — the site never holds your keys.
+
+- **SWD Audit** — scam check for tokens on Solana and 13 other chains: [/audit](https://swd-zetaphy.sawasdeecoin.com/audit)
+- **Super AI** — risk scanner with follow-up questions, market copilot, airdrop and post helpers: [/create-token?tab=super](https://swd-zetaphy.sawasdeecoin.com/create-token?tab=super)
+- **API v1 and widgets** — use the tools from your own site or bot: [/developers](https://swd-zetaphy.sawasdeecoin.com/developers)
+- **MCP server for AI agents** — `https://swd-zetaphy.sawasdeecoin.com/api/mcp`
+- **Offline transfer, handshake transfer, offline swap**: [/send-offline](https://swd-zetaphy.sawasdeecoin.com/send-offline)
+- **Quantum safety** and the ML-DSA ZETAPHY wallet: [/quantum](https://swd-zetaphy.sawasdeecoin.com/quantum)
+- **SWD × ZTPHY swap**: [/swd-ztphy](https://swd-zetaphy.sawasdeecoin.com/swd-ztphy)
+- **Token creator and Launchpad**: [/create-token](https://swd-zetaphy.sawasdeecoin.com/create-token) · [/launchpad](https://swd-zetaphy.sawasdeecoin.com/launchpad)
+- **Browser mining** and other ways to get SWD: [/mine](https://swd-zetaphy.sawasdeecoin.com/mine) · [/earn](https://swd-zetaphy.sawasdeecoin.com/earn)
+- **SWD Guard** browser extension: [/swd-guard](https://swd-zetaphy.sawasdeecoin.com/swd-guard)
+
+Full list: [zetaphy README](https://github.com/pospos191-alt/zetaphy#every-swd-tool-one-by-one)
