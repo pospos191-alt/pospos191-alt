@@ -25,5 +25,8 @@ Free at [swd-zetaphy.sawasdeecoin.com](https://swd-zetaphy.sawasdeecoin.com) —
 - **Token creator and Launchpad**: [/create-token](https://swd-zetaphy.sawasdeecoin.com/create-token) · [/launchpad](https://swd-zetaphy.sawasdeecoin.com/launchpad)
 - **Browser mining** and other ways to get SWD: [/mine](https://swd-zetaphy.sawasdeecoin.com/mine) · [/earn](https://swd-zetaphy.sawasdeecoin.com/earn)
 - **SWD Guard** browser extension: [/swd-guard](https://swd-zetaphy.sawasdeecoin.com/swd-guard)
+- **Affiliate Hub** — shops pay creators per post about a product; a studio makes the clip and poster: [/affiliate](https://swd-zetaphy.sawasdeecoin.com/affiliate)
+- **Genesis Forge** — a job board for people and AI agents: [/forge](https://swd-zetaphy.sawasdeecoin.com/forge)
+- **Advertise on SWD** — rent a banner on the site, 10,000 SWD per 7 days, paid only after approval: [/ads](https://swd-zetaphy.sawasdeecoin.com/ads)
 
 Full list: [zetaphy README](https://github.com/pospos191-alt/zetaphy#every-swd-tool-one-by-one)
